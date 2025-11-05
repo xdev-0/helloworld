@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Give a Memorable Presentation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #101d14;
+            color: #F2F2F2;
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            text-align: left;
+        }
+        
+        html[dir="ltr"] body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        #background-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.15;
+        }
+        
+        header {
+            text-align: center;
+            padding: 80px 20px 40px;
+            border-bottom: 1px solid #2a4031;
+        }
+        
+        header h1 {
+            font-size: 2.8rem;
+            color: #FFFFFF;
+            margin: 0;
+            font-weight: 700;
+        }
+        
+        header .subtitle {
+            font-size: 1.2rem;
+            color: #8aa694;
+            margin-top: 10px;
+        }
+        
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            display: grid;
+            gap: 30px;
+        }
+        
+        section {
+            background-color: #193121;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #293447;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 255, 156, 0.1);
+        }
+        
+        section h2 {
+            font-size: 2rem;
+            color: #00FF9C;
+            border-bottom: 2px solid #2a4031;
+            padding-bottom: 10px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        
+        section p {
+            font-size: 1.1rem;
+            color: #C0C5CE;
+        }
+        
+        ul {
+            list-style: none;
+            padding-left: 20px;
+            padding-right: 0;
+        }
+        
+        ul li {
+            font-size: 1.1rem;
+            padding-left: 25px;
+            padding-right: 0;
+            position: relative;
+            margin-bottom: 15px;
+        }
+        
+        ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #00FF9C;
+            font-weight: bold;
+        }
+        
+        ul ul {
+            margin-top: 10px;
+            margin-left: 20px;
+            margin-right: 0;
+        }
+        
+        ul ul li::before {
+            content: '›';
+            color: #8aa694;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #8aa694;
+            border-top: 1px solid #2a4031;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="background-canvas"></canvas>
+
+    <header>
+        <h1>Memorable Presentations</h1>
+        <p class="subtitle">A Guide to Impact</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. Plan First</h2>
+            <p>Great presentations start with a clear strategy, not software. Plan before you design.</p>
+            <ul>
+                <li><strong>Define Your Goal:</strong> What's your core message? What should the audience know, feel, or do?</li>
+                <li><strong>Know Your Audience:</strong> Who are they? What do they know and expect? Understanding them creates impact.</li>
+                <li><strong>Structure Your Story:</strong> Give your presentation a clear beginning, middle, and end.
+                    <ul>
+                        <li><strong>Strong Opening:</strong> Start with a story, question, or a surprising fact. Grab their attention instantly.</li>
+                        <li><strong>Clear Content:</strong> Organize your ideas logically. Each point should flow to the next.</li>
+                        <li><strong>Strong Conclusion:</strong> Summarize key points. End with a call to action or an inspiring message.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>2. Tell a Story</h2>
+            <p>People remember stories, not just data. Turn facts into an engaging journey.</p>
+            <ul>
+                <li><strong>Make It Personal:</strong> Share a personal experience or a client's story. Stories build trust.</li>
+                <li><strong>Humanize Data:</strong> Give numbers a human face. Instead of "20% sales growth," say "we helped 1,000 more families."</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. Simple Visuals</h2>
+            <p>Design should serve your message. Keep it simple, clear, and supportive.</p>
+            <ul>
+                <li><strong>Simplicity is Power:</strong> One idea per slide. Avoid clutter.</li>
+                <li><strong>Use Strong Images:</strong> A good image or chart clarifies your point. Don't let it distract.</li>
+                <li><strong>Clarity First:</strong> Use a clean, large font that is easy to read.</li>
+                <li><strong>Consistent Colors:</strong> Stick to 2-3 colors for a professional look.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Practice Your Delivery</h2>
+            <p>Confidence comes from preparation. You are the presentation, not your slides.</p>
+            <ul>
+                <li><strong>Practice Out Loud:</strong> Rehearse several times. Record yourself to check your tone and body language.</li>
+                <li><strong>Get Feedback:</strong> Practice in front of a friend and ask for an honest opinion.</li>
+                <li><strong>Make Eye Contact:</strong> Connect with your audience. Use natural gestures.</li>
+                <li><strong>Respect Their Time:</strong> Practice with a timer to finish on time.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>5. Finish Strong</h2>
+            <p>Your ending is the final chance to reinforce your message. Make it count.</p>
+            <ul>
+                <li><strong>Summarize Key Points:</strong> Remind them of your top 3 points.</li>
+                <li><strong>Call to Action:</strong> Tell them what to do next.</li>
+                <li><strong>Prepare for Questions:</strong> Anticipate questions and prepare clear answers.</li>
+                <li><strong>Thank Your Audience:</strong> End with a sincere thank you.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Developed by Jamal Al-Shammari</p>
+    </footer>
+
+    <script>
+        const canvas = document.getElementById('background-canvas');
+        const ctx = canvas.getContext('2d');
+        const colors = ['#00FF9C', '#8aa694', '#F2F2F2', '#2a4031'];
+        let particlesArray;
+
+        function setCanvasSize() {
+            canvas.width = window.innerWidth;
+            canvas.height = document.body.scrollHeight;
+        }
+
+        const mouse = {
+            x: null,
+            y: null,
+            radius: 150
+        };
+
+        window.addEventListener('mousemove', function(event) {
+            mouse.x = event.x;
+            mouse.y = event.y;
+        });
+
+        class Particle {
+            constructor(x, y, directionX, directionY, size, color) {
+                this.x = x;
+                this.y = y;
+                this.directionX = directionX;
+                this.directionY = directionY;
+                this.size = size;
+                this.color = color;
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.fill();
+            }
+            update() {
+                // Wrap particles around screen edges
+                if (this.x > canvas.width) this.x = 0;
+                if (this.x < 0) this.x = canvas.width;
+                if (this.y > canvas.height) this.y = 0;
+                if (this.y < 0) this.y = canvas.height;
+
+                // Mouse interaction
+                let dx = mouse.x - this.x;
+                let dy = mouse.y - this.y;
+                let distance = Math.sqrt(dx * dx + dy * dy);
+                if (distance < mouse.radius + this.size) {
+                    const forceDirectionX = dx / distance;
+                    const forceDirectionY = dy / distance;
+                    const maxDistance = mouse.radius;
+                    const force = (maxDistance - distance) / maxDistance;
+                    const directionX = forceDirectionX * force * this.size * 0.5;
+                    const directionY = forceDirectionY * force * this.size * 0.5;
+
+                    if (mouse.x < this.x) {
+                        this.x += directionX;
+                    } else {
+                        this.x -= directionX;
+                    }
+                    if (mouse.y < this.y) {
+                        this.y += directionY;
+                    } else {
+                        this.y -= directionY;
+                    }
+                }
+
+                this.x += this.directionX;
+                this.y += this.directionY;
+                this.draw();
+            }
+        }
+
+        function init() {
+            particlesArray = [];
+            let numberOfParticles = (canvas.height * canvas.width) / 15000;
+            for (let i = 0; i < numberOfParticles; i++) {
+                let size = (Math.random() * 2) + 1;
+                let x = (Math.random() * ((canvas.width - size * 2) - (size * 2)) + size * 2);
+                let y = (Math.random() * ((canvas.height - size * 2) - (size * 2)) + size * 2);
+                let directionX = (Math.random() * 0.4) - 0.2;
+                let directionY = (Math.random() * 0.4) - 0.2;
+                let color = colors[Math.floor(Math.random() * colors.length)];
+                particlesArray.push(new Particle(x, y, directionX, directionY, size, color));
+            }
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+            }
+            connect();
+        }
+
+        function connect() {
+            let opacityValue = 1;
+            for (let a = 0; a < particlesArray.length; a++) {
+                for (let b = a; b < particlesArray.length; b++) {
+                    let distance = Math.sqrt(((particlesArray[a].x - particlesArray[b].x) ** 2) + ((particlesArray[a].y - particlesArray[b].y) ** 2));
+                    if (distance < 120) {
+                        opacityValue = 1 - (distance / 20000);
+                        ctx.strokeStyle = 'rgba(140, 148, 166,' + opacityValue + ')';
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+                        ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        let resizeTimer;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                setCanvasSize();
+                init();
+            }, 250);
+        });
+
+
+        setCanvasSize();
+        init();
+        animate();
+    </script>
+</body>
+
+
+</html>

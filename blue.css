@@ -1,0 +1,95 @@
+:root {
+    --bg-color: #f0f4f0;
+    --primary-text-color: #1a3a1a;
+    --secondary-text-color: #3d523d;
+    --accent-color: #4CAF50;
+    --container-bg: #ffffff;
+}
+
+@font-face {
+    font-family: 'Alexandria-Medium';
+    src: url('Alexandria-Medium.ttf') format('truetype');
+    font-weight: normal;
+    font-display: swap;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Alexandria-Medium', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--primary-text-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--accent-color);
+    color: var(--container-bg);
+    padding: 2rem 1rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: var(--container-bg);
+    margin-bottom: 1.5rem;
+    padding: 1.5rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+h2 {
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+}
+
+ul {
+    list-style-position: inside;
+    /* Using logical properties for better LTR/RTL support */
+    padding-inline-start: 1rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+    color: var(--secondary-text-color);
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover,
+a:focus {
+    color: var(--primary-text-color);
+    text-decoration: underline;
+}
+
+
+/* Responsive Design for smaller screens */
+
+@media (max-width: 768px) {
+    header {
+        padding: 1.5rem 1rem;
+    }
+    header h1 {
+        font-size: 2rem;
+    }
+}
